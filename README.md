@@ -10,6 +10,15 @@
 
 This is a Next.js application with a Supabase integration dependency. The repository includes application source under `src/`, public assets and a checked-in npm lockfile. The presence of a dependency does not establish that a corresponding integration or feature is operational.
 
+## Documentation
+
+- [Documentation index](docs/DOCS_INDEX.md)
+- [Product specification](docs/PRODUCT_SPEC.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Implementation status](docs/IMPLEMENTATION_STATUS.md)
+- [Security and privacy](docs/SECURITY_AND_PRIVACY.md)
+- [Testing and release](docs/TESTING_AND_RELEASE.md)
+
 ## Development
 
 Use a Node.js version compatible with the checked-in Next.js release:
